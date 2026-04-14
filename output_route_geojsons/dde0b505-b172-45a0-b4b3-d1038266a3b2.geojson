@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "dde0b505-b172-45a0-b4b3-d1038266a3b2",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "297327", "FRAARCID": "494877", "FRFRANODE": "405283", "TOFRANODE": "404693", "STFIPS": "17", "CNTYFIPS": "113", "STCNTYFIPS": "17113", "STATEAB": "IL", "COUNTRY": "US", "FRADISTRCT": "4", "RROWNER1": "UP", "TRKRGHTS1": "AMTK", "DIVISION": "MID AMERICA", "SUBDIV": "JOLIET (UP)", "BRANCH": "#N\\A", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "7.939893494958808", "KM": "12.778045512842015", "TIMEZONE": "C", "CATEGORY": "LINCOLN SERVICE", "length": "12834.141513149425", "travel_time_sec": "721.9204601146552" }, "geometry": { "type": "LineString", "coordinates": [ [ -88.788108254598896, 40.640925177058698 ], [ -88.899423327203905, 40.563300190954692 ] ] } }
+]
+}

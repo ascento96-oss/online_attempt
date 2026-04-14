@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "ef2b0b04-7145-4b95-956a-eec556b42228",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "278244", "FRAARCID": "383167", "FRFRANODE": "468319", "TOFRANODE": "468363", "STFIPS": "36", "CNTYFIPS": "029", "STCNTYFIPS": "36029", "STATEAB": "NY", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "CSXT", "TRKRGHTS1": "AMTK", "TRKRGHTS2": "CN", "TRKRGHTS3": "CPRS", "TRKRGHTS4": "NS", "DIVISION": "ALBANY", "SUBDIV": "NIAGARA BRANCH", "BRANCH": "#N\\A", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "0.22464028041793882", "KM": "0.36152421049734834", "TIMEZONE": "E", "CATEGORY": "EMPIRE CORRIDOR", "length": "361.4286963045274", "travel_time_sec": "12.63245928831358" }, "geometry": { "type": "LineString", "coordinates": [ [ -78.874398623556601, 42.878484854591193 ], [ -78.870147280897498, 42.877585106693402 ] ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "278217", "FRAARCID": "383050", "FRFRANODE": "468363", "TOFRANODE": "468393", "STFIPS": "36", "CNTYFIPS": "029", "STCNTYFIPS": "36029", "STATEAB": "NY", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "CSXT", "TRKRGHTS1": "AMTK", "TRKRGHTS2": "CN", "TRKRGHTS3": "CPRS", "TRKRGHTS4": "NS", "DIVISION": "ALBANY", "SUBDIV": "NIAGARA BRANCH", "BRANCH": "#N\\A", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "0.20256935210700885", "KM": "0.3260044234061489", "TIMEZONE": "E", "CATEGORY": "EMPIRE CORRIDOR", "length": "325.9630759332022", "travel_time_sec": "11.392884207374058" }, "geometry": { "type": "LineString", "coordinates": [ [ -78.870147280897498, 42.877585106693402 ], [ -78.866285109080707, 42.876849118801594 ] ] } }
+]
+}
