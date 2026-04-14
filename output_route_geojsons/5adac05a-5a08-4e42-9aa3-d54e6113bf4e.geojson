@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "5adac05a-5a08-4e42-9aa3-d54e6113bf4e",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+
+]
+}

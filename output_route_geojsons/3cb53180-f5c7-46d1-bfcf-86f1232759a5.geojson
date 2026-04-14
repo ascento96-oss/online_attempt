@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "3cb53180-f5c7-46d1-bfcf-86f1232759a5",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "298196", "FRAARCID": "500651", "FRFRANODE": "427622", "TOFRANODE": "428192", "STFIPS": "26", "CNTYFIPS": "077", "STCNTYFIPS": "26077", "STATEAB": "MI", "COUNTRY": "US", "FRADISTRCT": "4", "RROWNER1": "AMTK", "RROWNER2": "NS", "DIVISION": "#N\\A", "SUBDIV": "MICHIGAN LINE (NS)", "BRANCH": "MICHIGAN LINE", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "9.588229332753057", "KM": "15.430790208870556", "TIMEZONE": "E", "CATEGORY": "MICHIGAN LINE", "length": "14457.319572831224", "travel_time_sec": "505.30437341934373" }, "geometry": { "type": "LineString", "coordinates": [ [ -85.518925169888007, 42.289042850391887 ], [ -85.353589075832602, 42.331914913760691 ] ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "298396", "FRAARCID": "502675", "FRFRANODE": "428452", "TOFRANODE": "428192", "STFIPS": "26", "CNTYFIPS": "077", "STCNTYFIPS": "26077", "STATEAB": "MI", "COUNTRY": "US", "FRADISTRCT": "4", "RROWNER1": "AMTK", "RROWNER2": "NS", "DIVISION": "#N\\A", "SUBDIV": "MICHIGAN LINE (NS)", "BRANCH": "MICHIGAN LINE", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "3.2028778417739767", "KM": "5.154542546476993", "TIMEZONE": "E", "CATEGORY": "MICHIGAN LINE", "length": "5049.692441192158", "travel_time_sec": "176.4941047406968" }, "geometry": { "type": "LineString", "coordinates": [ [ -85.353589075832602, 42.331914913760691 ], [ -85.2980655358311, 42.351022905851202 ] ] } }
+]
+}

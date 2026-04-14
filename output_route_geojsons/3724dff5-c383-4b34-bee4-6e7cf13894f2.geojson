@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "3724dff5-c383-4b34-bee4-6e7cf13894f2",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "278457", "FRAARCID": "384038", "FRFRANODE": "483361", "TOFRANODE": "483491", "STFIPS": "36", "CNTYFIPS": "065", "STCNTYFIPS": "36065", "STATEAB": "NY", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "CSXT", "TRKRGHTS1": "AMTK", "DIVISION": "NORTHERN", "SUBDIV": "MOHAWK", "BRANCH": "#N\\A", "PASSNGR": "A", "STRACNET": "S", "TRACKS": "2.0", "NET": "M", "MILES": "1.4119808948921297", "KM": "2.272367526044332", "TIMEZONE": "E", "CATEGORY": "EMPIRE CORRIDOR", "length": "2259.643170938206", "travel_time_sec": "78.97781956677224" }, "geometry": { "type": "LineString", "coordinates": [ [ -75.411489951831996, 43.196956046649895 ], [ -75.439012679237294, 43.199504811381296 ] ] } }
+]
+}

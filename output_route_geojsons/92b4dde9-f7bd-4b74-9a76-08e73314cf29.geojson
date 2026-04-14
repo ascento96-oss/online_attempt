@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "92b4dde9-f7bd-4b74-9a76-08e73314cf29",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "278314", "FRAARCID": "383429", "FRFRANODE": "486659", "TOFRANODE": "486858", "STFIPS": "36", "CNTYFIPS": "057", "STCNTYFIPS": "36057", "STATEAB": "NY", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "CSXT", "TRKRGHTS1": "AMTK", "DIVISION": "NORTHERN", "SUBDIV": "MOHAWK", "BRANCH": "#N\\A", "PASSNGR": "A", "STRACNET": "S", "TRACKS": "2.0", "NET": "M", "MILES": "4.60592407467892", "KM": "7.412531099102271", "TIMEZONE": "E", "CATEGORY": "EMPIRE CORRIDOR", "length": "7348.932140208178", "travel_time_sec": "256.85588062863536" }, "geometry": { "type": "LineString", "coordinates": [ [ -74.376256840552202, 42.953903792430388 ], [ -74.450305294612306, 42.916643594565187 ] ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "278383", "FRAARCID": "383622", "FRFRANODE": "486302", "TOFRANODE": "486659", "STFIPS": "36", "CNTYFIPS": "057", "STCNTYFIPS": "36057", "STATEAB": "NY", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "CSXT", "TRKRGHTS1": "AMTK", "DIVISION": "NORTHERN", "SUBDIV": "MOHAWK", "BRANCH": "#N\\A", "PASSNGR": "A", "STRACNET": "S", "TRACKS": "2.0", "NET": "M", "MILES": "7.370029917036819", "KM": "11.860937148678", "TIMEZONE": "E", "CATEGORY": "EMPIRE CORRIDOR", "length": "10607.366921556455", "travel_time_sec": "370.7429215301285" }, "geometry": { "type": "LineString", "coordinates": [ [ -74.450305294612306, 42.916643594565187 ], [ -74.579470290764704, 42.909713795628996 ] ] } }
+]
+}

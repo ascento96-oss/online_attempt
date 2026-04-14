@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "37f6eb7f-d2d9-4c9b-a7d1-112844547186",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "283228", "FRAARCID": "418436", "FRFRANODE": "478517", "TOFRANODE": "478514", "STFIPS": "42", "CNTYFIPS": "071", "STCNTYFIPS": "42071", "STATEAB": "PA", "COUNTRY": "US", "FRADISTRCT": "2", "RROWNER1": "AMTK", "TRKRGHTS1": "NS", "DIVISION": "MID-ATLANTIC", "SUBDIV": "KEYSTONE CORRIDOR", "BRANCH": "HARRISBURG LINE", "PASSNGR": "A", "TRACKS": "2.0", "NET": "M", "MILES": "0.06441220273554611", "KM": "0.10366159932243338", "TIMEZONE": "E", "CATEGORY": "KEYSTONE CORRIDOR", "length": "103.79856580106848", "travel_time_sec": "4.005089355668238" }, "geometry": { "type": "LineString", "coordinates": [ [ -76.611265311458993, 40.146332810003891 ], [ -76.612413220949904, 40.146641917650292 ] ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "280836", "FRAARCID": "396879", "FRFRANODE": "478514", "TOFRANODE": "478294", "STFIPS": "42", "CNTYFIPS": "071", "STCNTYFIPS": "42071", "STATEAB": "PA", "COUNTRY": "US", "FRADISTRCT": "2", "RROWNER1": "AMTK", "TRKRGHTS1": "NS", "DIVISION": "MID-ATLANTIC", "SUBDIV": "KEYSTONE CORRIDOR", "BRANCH": "HARRISBURG LINE", "PASSNGR": "A", "TRACKS": "2.0", "NET": "M", "MILES": "3.107884047914875", "KM": "5.001664548536614", "TIMEZONE": "E", "CATEGORY": "KEYSTONE CORRIDOR", "length": "5003.313809104062", "travel_time_sec": "193.05390903295418" }, "geometry": { "type": "LineString", "coordinates": [ [ -76.612413220949904, 40.146641917650292 ], [ -76.668835772429802, 40.158915653801991 ] ] } }
+]
+}

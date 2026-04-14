@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "4512061d-976e-4aca-85d8-a96811376739",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "77117", "FRAARCID": "392132", "FRFRANODE": "476034", "TOFRANODE": "476049", "STFIPS": "11", "CNTYFIPS": "001", "STCNTYFIPS": "11001", "STATEAB": "DC", "COUNTRY": "US", "FRADISTRCT": "2", "RROWNER1": "AMTK", "TRKRGHTS1": "VREX", "SUBDIV": "", "BRANCH": "", "PASSNGR": "B", "TRACKS": "0.0", "NET": "O", "MILES": "0.4769415774666322", "KM": "0.7675646011756622", "TIMEZONE": "E", "CATEGORY": "NORTHEAST CORRIDOR", "length": "762.8974887063973", "travel_time_sec": "26.664378246048837", "TRKRGHTS2": null, "TRKRGHTS3": null, "DIVISION": null }, "geometry": { "type": "LineString", "coordinates": [ [ -77.006870632559298, 38.897274638690796 ], [ -77.004066243159301, 38.903780177054095 ] ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "279877", "FRAARCID": "393114", "FRFRANODE": "476049", "TOFRANODE": "476059", "STFIPS": "11", "CNTYFIPS": "001", "STCNTYFIPS": "11001", "STATEAB": "DC", "COUNTRY": "US", "FRADISTRCT": "2", "RROWNER1": "AMTK", "TRKRGHTS1": "MARC", "SUBDIV": "WASHINGTON TERMINAL", "BRANCH": "MAINLINE", "PASSNGR": "B", "TRACKS": "2.0", "NET": "M", "MILES": "0.3701684338926197", "KM": "0.5957295395335633", "TIMEZONE": "E", "CATEGORY": "NORTHEAST CORRIDOR", "length": "596.0402815454512", "travel_time_sec": "20.83247585984101", "TRKRGHTS2": "NS", "TRKRGHTS3": "VREX", "DIVISION": "MID-ATLANTIC" }, "geometry": { "type": "LineString", "coordinates": [ [ -77.004066243159301, 38.903780177054095 ], [ -77.002076855690703, 38.908913264031384 ] ] } }
+]
+}

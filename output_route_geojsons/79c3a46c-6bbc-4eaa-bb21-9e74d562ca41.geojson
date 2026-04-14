@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "79c3a46c-6bbc-4eaa-bb21-9e74d562ca41",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "278137", "FRAARCID": "382550", "FRFRANODE": "475683", "TOFRANODE": "475765", "STFIPS": "36", "CNTYFIPS": "117", "STCNTYFIPS": "36117", "STATEAB": "NY", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "CSXT", "TRKRGHTS1": "AMTK", "DIVISION": "NORTHERN", "SUBDIV": "ROCHESTER", "BRANCH": "#N\\A", "PASSNGR": "A", "STRACNET": "S", "TRACKS": "2.0", "NET": "M", "MILES": "1.65885980362142", "KM": "2.669681411162133", "TIMEZONE": "E", "CATEGORY": "EMPIRE CORRIDOR", "length": "2671.92057880262", "travel_time_sec": "93.38751537562555" }, "geometry": { "type": "LineString", "coordinates": [ [ -77.088138846557896, 43.059297736814791 ], [ -77.116145229607099, 43.071780611200801 ] ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "277985", "FRAARCID": "381354", "FRFRANODE": "475683", "TOFRANODE": "475432", "STFIPS": "36", "CNTYFIPS": "117", "STCNTYFIPS": "36117", "STATEAB": "NY", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "CSXT", "TRKRGHTS1": "AMTK", "DIVISION": "NORTHERN", "SUBDIV": "ROCHESTER", "BRANCH": "#N\\A", "PASSNGR": "A", "STRACNET": "S", "TRACKS": "2.0", "NET": "M", "MILES": "6.061816899639855", "KM": "9.755568167670338", "TIMEZONE": "E", "CATEGORY": "EMPIRE CORRIDOR", "length": "8222.622730035653", "travel_time_sec": "287.39263910804226" }, "geometry": { "type": "LineString", "coordinates": [ [ -77.116145229607099, 43.071780611200801 ], [ -77.216882803234995, 43.06793182990809 ] ] } }
+]
+}

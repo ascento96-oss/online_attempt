@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "7bdcabd8-89d7-4aac-9094-58a0b6ffab7e",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "295930", "FRAARCID": "490266", "FRFRANODE": "402584", "TOFRANODE": "402793", "STFIPS": "17", "CNTYFIPS": "107", "STCNTYFIPS": "17107", "STATEAB": "IL", "COUNTRY": "US", "FRADISTRCT": "4", "RROWNER1": "UP", "TRKRGHTS1": "AMTK", "DIVISION": "MID AMERICA", "SUBDIV": "SPRINGFIELD (UP)", "BRANCH": "#N\\A", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "4.079759780246107", "KM": "6.565750055280502", "TIMEZONE": "C", "CATEGORY": "LINCOLN SERVICE", "length": "6511.622921690513", "travel_time_sec": "227.5907040590859" }, "geometry": { "type": "LineString", "coordinates": [ [ -89.280653196273306, 40.2194237141588 ], [ -89.230046452028901, 40.262969033852798 ] ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "298675", "FRAARCID": "507186", "FRFRANODE": "402866", "TOFRANODE": "402793", "STFIPS": "17", "CNTYFIPS": "107", "STCNTYFIPS": "17107", "STATEAB": "IL", "COUNTRY": "US", "FRADISTRCT": "4", "RROWNER1": "UP", "TRKRGHTS1": "AMTK", "DIVISION": "MID AMERICA", "SUBDIV": "SPRINGFIELD (UP)", "BRANCH": "#N\\A", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "1.7239905449082213", "KM": "2.774499388503554", "TIMEZONE": "C", "CATEGORY": "LINCOLN SERVICE", "length": "2790.101752721158", "travel_time_sec": "97.51811951258416" }, "geometry": { "type": "LineString", "coordinates": [ [ -89.230046452028901, 40.262969033852798 ], [ -89.208306825097793, 40.281597962976896 ] ] } }
+]
+}

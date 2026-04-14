@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "bf5f2c58-32eb-4cce-9dea-e38b4af3008f",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "300731", "FRAARCID": "522793", "FRFRANODE": "413120", "TOFRANODE": "413157", "STFIPS": "17", "CNTYFIPS": "031", "STCNTYFIPS": "17031", "STATEAB": "IL", "COUNTRY": "US", "FRADISTRCT": "4", "RROWNER1": "CN", "TRKRGHTS1": "AMTK", "TRKRGHTS2": "CSS", "TRKRGHTS3": "NIRC", "TRKRGHTS4": "UP", "DIVISION": "IOWA", "SUBDIV": "JOLIET (CN)", "BRANCH": "MAIN", "PASSNGR": "B", "TRACKS": "2.0", "NET": "M", "MILES": "0.45871924620014537", "KM": "0.7382385430338129", "TIMEZONE": "C", "CATEGORY": "LINCOLN SERVICE", "length": "739.0513612187971", "travel_time_sec": "25.830921362987084" }, "geometry": { "type": "LineString", "coordinates": [ [ -87.801442053403605, 41.798164352275791 ], [ -87.809358481997705, 41.795185971354591 ] ] } }
+]
+}

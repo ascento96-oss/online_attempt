@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "a8f4a4a4-9d98-4cbb-b21c-bd1c50ad3709",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "301787", "FRAARCID": "535176", "FRFRANODE": "496983", "TOFRANODE": "494911", "STFIPS": "25", "CNTYFIPS": "025", "STCNTYFIPS": "25025", "STATEAB": "MA", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "MBTA", "TRKRGHTS1": "AMTK", "DIVISION": "NORTHEAST", "SUBDIV": "EAST", "BRANCH": "SHORE LINE", "PASSNGR": "B", "TRACKS": "1.0", "NET": "M", "MILES": "1.0468918357458494", "KM": "1.6848124641314965", "TIMEZONE": "E", "CATEGORY": "NORTHEAST CORRIDOR", "length": "1690.3021774144909", "travel_time_sec": "59.078522705749194" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.075149999501093, 42.347559999327302 ], [ -71.089137939878, 42.336592348401595 ] ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "cb2caefd-bd06-457d-8f54-c5c1a2c0d1bd",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "278361", "FRAARCID": "383547", "FRFRANODE": "489486", "TOFRANODE": "490296", "STFIPS": "36", "CNTYFIPS": "093", "STCNTYFIPS": "36093", "STATEAB": "NY", "COUNTRY": "US", "FRADISTRCT": "1", "RROWNER1": "AMTK", "TRKRGHTS1": "CSXT", "DIVISION": "ALBANY", "SUBDIV": "HUDSON LINE", "BRANCH": "HUDSON LINE", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "8.986611618455731", "KM": "14.462578413648847", "TIMEZONE": "E", "CATEGORY": "EMPIRE CORRIDOR", "length": "14044.09667817328", "travel_time_sec": "612.0913806467775" }, "geometry": { "type": "LineString", "coordinates": [ [ -74.078521032888901, 42.895456966079593 ], [ -73.941876717579902, 42.819554926470992 ] ] } }
+]
+}

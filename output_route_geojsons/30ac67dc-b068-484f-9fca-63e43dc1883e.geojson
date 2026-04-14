@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "30ac67dc-b068-484f-9fca-63e43dc1883e",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "298217", "FRAARCID": "500793", "FRFRANODE": "433551", "TOFRANODE": "434257", "STFIPS": "26", "CNTYFIPS": "075", "STCNTYFIPS": "26075", "STATEAB": "MI", "COUNTRY": "US", "FRADISTRCT": "4", "RROWNER1": "AMTK", "RROWNER2": "NS", "DIVISION": "#N\\A", "SUBDIV": "MICHIGAN LINE (NS)", "BRANCH": "MICHIGAN LINE", "PASSNGR": "A", "TRACKS": "1.0", "NET": "M", "MILES": "6.5891590365805355", "KM": "10.604244769056203", "TIMEZONE": "E", "CATEGORY": "MICHIGAN LINE", "length": "10089.20107970145", "travel_time_sec": "352.6322707468468" }, "geometry": { "type": "LineString", "coordinates": [ [ -84.208370067988298, 42.253142308960008 ], [ -84.327247034687502, 42.23217347431779 ] ] } }
+]
+}

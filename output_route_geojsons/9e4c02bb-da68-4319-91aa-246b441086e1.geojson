@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "9e4c02bb-da68-4319-91aa-246b441086e1",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "302992", "FRAARCID": "536857", "FRFRANODE": "497922", "TOFRANODE": "497921", "STFIPS": "12", "CNTYFIPS": "095", "STCNTYFIPS": "12095", "STATEAB": "FL", "COUNTRY": "US", "FRADISTRCT": "3", "RROWNER1": "BLF", "SUBDIV": "ORLANDO EXTENSION", "BRANCH": "", "PASSNGR": "I", "TRACKS": "1.0", "NET": "M", "MILES": "27.88592719790958", "KM": "44.87813937667135", "TIMEZONE": "E", "CATEGORY": "BRIGHTLINE", "length": "40576.933645870966", "travel_time_sec": "2282.452517580242" }, "geometry": { "type": "LineString", "coordinates": [ [ -80.896638285234999, 28.452561409779797 ], [ -81.308418795308697, 28.411786258560294 ] ] } }
+]
+}
